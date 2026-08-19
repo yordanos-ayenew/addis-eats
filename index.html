@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Addis-eats</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+  <section id="menu-container" aria-labelledby="menu-heading">
+    <h2 id="menu-heading">Menu</h2>
+    <nav class="category-filters" aria-label="Filter menu by category">
+      <button class="filter-btn active"  data-filter="all"> All</button>
+      <button class="filter-btn" data-filter="wot">Wot Dishes</button>
+      <button class="filter-btn" data-filter="kitfo">Kitfo</button>
+      <button class="filter-btn" data-filter="veg">Vegetarian</button>
+      <button class="filter-btn" data-filter="drinks">Drinks</button>
+    </nav>
+    <div class="menu-grid" id="menu">
+      <article class="dish-card" data-id="1" data-category="wot" >
+        <img src="images/01_doro_wot.jpg" alt="Doro Wot served with injera" class="dish-img">
+        <div class="dish-info">
+          <h3 class="dish-title">Doro Wot</h3>
+          <p class="dish-description">Spicy chicken stew <br>served with injera.</p>
+          <div class="dish-footer">
+            <span class="price">ETB 250</span>
+            <button class="add-to-cart-btn">Add to Cart <span class="plus-icon">+</span></button>
+          </div>
+        </div>
+      </article>
+      <article class="dish-card" data-id="2" data-category="kitfo">
+        <img src="images/02_kitfo_beef.jpg" alt="Kitfo minced beef" class="dish-img">
+        <div class="dish-info">
+          <h3 class="dish-title">Kitfo (Beef)</h3>
+          <p class="dish-description">Ethiopian minced beef<br> with mitmita.</p>
+          <div class="dish-footer">
+            <span class="price">ETB 220</span>
+            <button class="add-to-cart-btn">Add to Cart <span class="plus-icon">+</span></button>
+          </div>
+        </div>
+      </article>
+<article class="dish-card" data-id="3" data-category="wot">
+  <img src="images/03_tibs.jpg" alt="Sauteed beef with onions, tomatoes, and peppers" class="dish-img">
+  <div class="dish-info">
+    <h3 class="dish-title">Tibs</h3>
+    <p class="dish-description">Sautéed beef with <br> onions, tomatoes & peppers.</p>
+    <div class="dish-footer">
+      <span class="price">ETB 200</span>
+      <button class="add-to-cart-btn">Add to Cart <span class="plus-icon">+</span></button>
+    </div>
+  </div>
+</article>
+<article class="dish-card" data-id="4" data-category="wot">
+  <img src="images/04_shiro_wot.jpg" alt="Chickpea stew with berbere" class="dish-img">
+  <div class="dish-info">
+    <h3 class="dish-title">Shiro Wot</h3>
+    <p class="dish-description">Chickpea stew with <br>berbere.</p>
+    <div class="dish-footer">
+      <span class="price">ETB 150</span>
+      <button class="add-to-cart-btn">Add to Cart <span class="plus-icon">+</span></button>
+    </div>
+  </div>
+</article>
+<article class="dish-card" data-id="5" data-category="veg">
+  <img src="images/05_veggie_combo.jpg" alt="A variety of vegetarian dishes" class="dish-img">
+  <div class="dish-info">
+    <h3 class="dish-title">Veggie Combo</h3>
+    <p class="dish-description">A variety of vegetarian <br> dishes.</p>
+    <div class="dish-footer">
+      <span class="price">ETB 180</span>
+      <button class="add-to-cart-btn">Add to Cart <span class="plus-icon">+</span></button>
+    </div>
+  </div>
+</article>
+<article class="dish-card" data-id="6" data-category="drinks">
+  <img src="images/06_fresh_juice.jpg" alt="Seasonal fresh fruit juice" class="dish-img">
+  <div class="dish-info">
+    <h3 class="dish-title">Fresh Juice</h3>
+    <p class="dish-description">Seasonal fresh fruit <br> juice.</p>
+    <div class="dish-footer">
+      <span class="price">ETB 100</span>
+      <button class="add-to-cart-btn">Add to Cart <span class="plus-icon">+</span></button>
+    </div>
+  </div>
+</article>
+    </div>
+  </section>
+</main>
+</body>
+<script src="app.js"></script>
+</html>
