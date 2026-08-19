@@ -31,7 +31,7 @@ async function loadMenu() {
             throw new Error("Failed to load menu data.");
         }
         state.dishes =
-            await response.json();
+            await res.json();
         render();
     } catch (error) {
         console.error(error);
