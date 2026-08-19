@@ -1,0 +1,61 @@
+[
+    {
+        "id": 1,
+        "name": "Doro Wot",
+        "category": "wot",
+        "description": "Spicy chicken stew served with injera.",
+        "price": 250,
+        "image": "images/01_doro_wot.jpg",
+        "alt": "Doro Wot served with injera"
+    },
+
+    {
+        "id": 2,
+        "name": "Kitfo (Beef)",
+        "category": "kitfo",
+        "description": "Ethiopian minced beef with mitmita.",
+        "price": 220,
+        "image": "images/02_kitfo_beef.jpg",
+        "alt": "Kitfo minced beef"
+    },
+
+    {
+        "id": 3,
+        "name": "Tibs",
+        "category": "wot",
+        "description": "Sautéed beef with onions, tomatoes & peppers.",
+        "price": 200,
+        "image": "images/03_tibs.jpg",
+        "alt": "Sautéed beef with onions, tomatoes, and peppers"
+    },
+
+    {
+        "id": 4,
+        "name": "Shiro Wot",
+        "category": "wot",
+        "description": "Chickpea stew with berbere.",
+        "price": 150,
+        "image": "images/04_shiro_wot.jpg",
+        "alt": "Chickpea stew with berbere"
+    },
+
+    {
+        "id": 5,
+        "name": "Veggie Combo",
+        "category": "veg",
+        "description": "A variety of vegetarian dishes.",
+        "price": 180,
+        "image": "images/05_veggie_combo.jpg",
+        "alt": "A variety of vegetarian dishes"
+    },
+
+    {
+        "id": 6,
+        "name": "Fresh Juice",
+        "category": "drinks",
+        "description": "Seasonal fresh fruit juice.",
+        "price": 100,
+        "image": "images/06_fresh_juice.jpg",
+        "alt": "Seasonal fresh fruit juice"
+    }
+]
