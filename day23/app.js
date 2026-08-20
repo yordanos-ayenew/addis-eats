@@ -348,18 +348,6 @@ checkoutButton.addEventListener("click", function () {
     }
 );
 
-userButton.addEventListener("click", function (event) {
-        event.stopPropagation();
-        userDropdown.classList.toggle("show");
-    }
-);
-
-document.addEventListener("click",
-    function () {
-        userDropdown.classList.remove("show");
-    }
-);
-
 async function init() {
     loadCart();
     await loadMenu();

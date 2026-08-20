@@ -169,48 +169,6 @@ body {
     font-size: 22px;
 }
 
-.arrow {
-    font-size: 10px;
-    margin-left: 2px;
-}
-
-.user-dropdown {
-    position: absolute;
-    top: 75px;
-    right: 0;
-    width: 175px;
-    background-color: #ffffff;
-    border: 1px solid #dddddd;
-    border-radius: 6px;
-    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.12);
-    display: none;
-    z-index: 1000;
-    overflow: hidden;
-}
-
-.user-dropdown.show {
-    display: block;
-}
-
-.user-dropdown a {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    padding: 13px 15px;
-    color: #333333;
-    text-decoration: none;
-    font-size: 14px;
-}
-
-.user-dropdown a:hover {
-    background-color: #f2f8f4;
-    color: #087f3f;
-}
-
-.user-dropdown a i {
-    width: 18px;
-}
-
 main {
     width: 100%;
 }
