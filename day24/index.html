@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Addis Eats</title>
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    >
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="logo-area">
+            <div class="logo">
+                <i class="fa-solid fa-bowl-food"></i>
+            </div>
+
+            <div class="brand">
+                <h1>Addis Eats</h1>
+                <p>Eat good. Support local.</p>
+            </div>
+        </div>
+
+        <div class="search-area">
+            <div class="search-box">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input
+                    type="search"
+                    id="searchInput"
+                    placeholder="Search for a dish...">
+            </div>
+            <button id="searchButton">Search</button>
+        </div>
+
+        <div class="header-right">
+            <div class="cart" id="cartButton">
+                <div class="cart-icon">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <span class="cart-badge" id="cartBadge">0</span>
+                </div>
+                <span class="cart-text">Cart</span>
+            </div>
+
+            <div class="user-area" id="userButton">
+                <i class="fa-regular fa-user user-icon"></i>
+                <span class="user-name">Hi, Selam</span>
+
+            </div>
+        </div>
+    </header>
+    <main>
+
+        <!-- ================= MENU ================= -->
+
+        <section
+            id="menu-container"
+            aria-labelledby="menu-heading">
+            <h2 id="menu-heading">Menu</h2>
+
+            <nav
+                class="category-filters"
+                aria-label="Filter menu by category">
+
+                <button
+                    class="filter-btn active"
+                    data-filter="all">All
+                </button>
+
+                <button
+                    class="filter-btn"
+                    data-filter="wot">Wot Dishes
+                </button>
+
+                <button
+                    class="filter-btn"
+                    data-filter="kitfo">Kitfo
+                </button>
+
+                <button
+                    class="filter-btn"
+                    data-filter="veg">Vegetarian
+                </button>
+
+                <button
+                    class="filter-btn"
+                    data-filter="drinks">Drinks
+                </button>
+            </nav>
+
+            <div
+                class="menu-grid"
+                id="menu">
+            </div>
+        </section>
+
+        <!-- ================= CART ================= -->
+
+        <section
+            class="cart-section" aria-labelledby="cart-heading">
+            <div class="cart-header">
+                <h2 id="cart-heading">
+                    Your Cart
+                    <span id="cart-count">(0)</span>
+                </h2>
+                <button id="clear-cart">Clear all</button>
+            </div>
+            <div id="cart-list">
+                <div class="empty-cart">
+                    <p>Your cart is empty.</p>
+                </div>
+            </div>
+
+
+            <div class="cart-summary">
+                <div class="summary-row">
+                    <span>Subtotal</span>
+                    <span id="subtotal">ETB 0</span>
+                </div>
+                <div class="summary-row">
+                    <span>Delivery Fee</span>
+                    <span id="delivery-fee">ETB 0</span>
+                </div>
+                <div class="summary-row total-row">
+                    <span>Total</span>
+                    <span id="total">ETB 0</span>
+                </div>
+
+<form id="checkout" novalidate>
+    <label>
+        Name
+        <input id="name" placeholder="Enter your name">
+    </label>
+    <label>
+        Phone (TeleBirr)
+        <input id="phone" placeholder="09xxxxxxxx">
+    </label>
+    <label>
+        Delivery area
+        <select id="area">
+            <option>Bole</option>
+            <option>Kazanchis</option>
+            <option>Megenagna</option>
+        </select>
+    </label>
+    <p id="checkout-message" class="checkout-message" aria-live="polite"></p>
+    <button type="submit">Place order</button>
+</form>
+
+<p class="secure-text">Secure checkout</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-copyright">
+            © 2026 Addis Eats. All rights reserved.
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
